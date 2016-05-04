@@ -10,4 +10,3 @@ Tiene muchas características que pueden variar de un [oferta ](http://www.poten
 
 Estos indicadores también tienen diferencias en las especificaciones. A la página de ejemplo de las diferencias de especificación, un puntero láser violeta difieren en la fuente de alimentación. Un puntero puede ejecutar en una pieza de la batería o en el par de este tipo de batería. Otro puntero se ejecuta en 18650, mientras que otros se alimenta mediante batería CR123A. El puntero también puede diferir en sus tamaños.
 
-http://www.potentelaser.com/comprar-laser-verde-5w.html
